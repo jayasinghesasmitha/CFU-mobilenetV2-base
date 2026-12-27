@@ -1,0 +1,165 @@
+[6n[H[J]0;Renode[32m22:33:51.4366 [INFO] Loaded monitor commands from: /home/claude/tc/r114/scripts/monitor.py
+[39;49m[0mRenode, version 1.14.0.29506 (81da46c1-202308081623)
+
+[31;1m(monitor) [0mi $CWD/webcam_uart.resc
+[32m22:33:51.7073 [INFO] Including script: /home/x/CFU-Playground/proj/mobilenetv3_full_cfu_fused_webcam/build/renode/webcam_uart.resc
+[39;49m[32m22:33:51.7203 [INFO] System bus created.
+[39;49m[33m22:33:52.3912 [WARNING] SimulationFilePath not set!
+[39;49m[32m22:33:53.1543 [INFO] digilent_arty: GDB server with all CPUs started on port :10001
+[39;49m[33m22:33:53.1853 [WARNING] Method HandleMainMessage is marked with Export attribute, but was not exported.
+[39;49m[33m22:33:53.1880 [WARNING] Method Receive is marked with Export attribute, but was not exported.
+[39;49m[32m22:33:53.2050 [INFO] sysbus: Loading segment of 5792480 bytes length at 0x40000000.
+[39;49m[32m22:33:53.3120 [INFO] cpu: Setting PC value to 0x40000000.
+[39;49mStarting emulation...
+[32m22:33:53.5310 [INFO] digilent_arty: Machine started.
+[39;49m[32m22:33:53.6320 [INFO] uart: [host: 0.47s (+0.47s)|virt: 24.6ms (+24.6ms)] Hello, World!
+[39;49m[32m22:33:53.6320 [INFO] uart: [host: 0.47s (+0.47s)|virt: 24.6ms (+24.6ms)] Hello, World!
+[39;49m[32m22:33:53.6321 [INFO] uart: [host: 0.47s (+0.42ms)|virt:     24.6ms (+0s)] 
+[39;49m[32m22:33:53.6321 [INFO] uart: [host: 0.47s (+0.37ms)|virt:     24.6ms (+0s)] 
+[39;49m[33;1m(digilent_arty) [0m[32m22:33:53.6377 [INFO] uart: [host: 0.48s (+2.57ms)|virt:     24.6ms (+0s)] CFU Playground
+[39;49m[32m22:33:53.6379 [INFO] uart: [host: 0.47s (+2.42ms)|virt:     24.6ms (+0s)] CFU Playground
+[39;49m[32m22:33:53.6382 [INFO] uart: [host: 0.48s (+3.68ms)|virt:     24.6ms (+0s)] ==============
+[39;49m[32m22:33:53.6382 [INFO] uart: [host: 0.48s (+3.68ms)|virt:     24.6ms (+0s)] ==============
+[39;49m[32m22:33:53.6387 [INFO] uart: [host: 0.48s (+0.82ms)|virt:  24.7ms (+0.1ms)]  1: TfLM Models menu
+[39;49m[32m22:33:53.6388 [INFO] uart: [host: 0.48s (+0.82ms)|virt:  24.7ms (+0.1ms)]  1: TfLM Models menu
+[39;49m[32m22:33:53.6395 [INFO] uart: [host: 0.48s (+0.79ms)|virt:     24.7ms (+0s)]  2: Functional CFU Tests
+[39;49m[32m22:33:53.6397 [INFO] uart: [host:  0.48s (+0.8ms)|virt:     24.7ms (+0s)]  2: Functional CFU Tests
+[39;49m[32m22:33:53.6400 [INFO] uart: [host: 0.48s (+0.39ms)|virt:     24.7ms (+0s)]  3: Project menu
+[39;49m[32m22:33:53.6401 [INFO] uart: [host: 0.48s (+0.38ms)|virt:     24.7ms (+0s)]  3: Project menu
+[39;49m[32m22:33:53.6408 [INFO] uart: [host: 0.48s (+0.92ms)|virt:     24.7ms (+0s)]  4: Performance Counter Tests
+[39;49m[32m22:33:53.6409 [INFO] uart: [host: 0.48s (+0.93ms)|virt:     24.7ms (+0s)]  4: Performance Counter Tests
+[39;49m[32m22:33:53.6414 [INFO] uart: [host: 0.48s (+0.59ms)|virt:     24.7ms (+0s)]  5: TFLite Unit Tests
+[39;49m[32m22:33:53.6415 [INFO] uart: [host: 0.48s (+0.59ms)|virt:     24.7ms (+0s)]  5: TFLite Unit Tests
+[39;49m[32m22:33:53.6418 [INFO] uart: [host:  0.48s (+0.4ms)|virt:     24.7ms (+0s)]  6: Benchmarks
+[39;49m[32m22:33:53.6420 [INFO] uart: [host: 0.48s (+0.41ms)|virt:     24.7ms (+0s)]  6: Benchmarks
+[39;49m[32m22:33:53.6423 [INFO] uart: [host: 0.48s (+0.38ms)|virt:     24.7ms (+0s)]  7: Util Tests
+[39;49m[32m22:33:53.6424 [INFO] uart: [host: 0.48s (+0.35ms)|virt:     24.7ms (+0s)]  7: Util Tests
+[39;49m[32m22:33:53.6427 [INFO] uart: [host: 0.48s (+0.39ms)|virt:     24.7ms (+0s)]  8: Embench IoT
+[39;49m[32m22:33:53.6428 [INFO] uart: [host: 0.48s (+0.39ms)|virt:     24.7ms (+0s)]  8: Embench IoT
+[39;49m[32m22:33:53.7157 [INFO] uart: [host: 0.55s (+69.68ms)|virt:   98.7ms (+74ms)] main> 3
+[39;49m[32m22:33:53.7161 [INFO] uart: [host: 0.55s (+69.7ms)|virt:   98.7ms (+74ms)] main> 3
+[39;49m[32m22:33:53.7163 [INFO] uart: [host:  0.55s (+0.12ms)|virt:     98.7ms (+0s)] 
+[39;49m[32m22:33:53.7164 [INFO] uart: [host:  0.55s (+0.1ms)|virt:     98.7ms (+0s)] 
+[39;49m[32m22:33:53.7175 [INFO] uart: [host:  0.55s (+0.41ms)|virt:     98.7ms (+0s)] Running Project menu
+[39;49m[32m22:33:53.7175 [INFO] uart: [host: 0.55s (+0.41ms)|virt:     98.7ms (+0s)] Running Project menu
+[39;49m[32m22:33:53.7175 [INFO] uart: [host:    0.55s (+72?s)|virt:     98.7ms (+0s)] 
+[39;49m[32m22:33:53.7176 [INFO] uart: [host:   0.55s (+71?s)|virt:     98.7ms (+0s)] 
+[39;49m[32m22:33:53.7182 [INFO] uart: [host:  0.55s (+0.82ms)|virt:     98.7ms (+0s)] ========================================
+[39;49m[32m22:33:53.7183 [INFO] uart: [host: 0.55s (+0.82ms)|virt:     98.7ms (+0s)] ========================================
+[39;49m[32m22:33:53.7212 [INFO] uart: [host:  0.56s (+7.48ms)|virt:     98.7ms (+0s)]  MobileNetV3-small (full) INT8  -  FUSED-CFU WEBCAM SERVER
+[39;49m[32m22:33:53.7213 [INFO] uart: [host: 0.56s (+7.49ms)|virt:     98.7ms (+0s)]  MobileNetV3-small (full) INT8  -  FUSED-CFU WEBCAM SERVER
+[39;49m[32m22:33:53.7248 [INFO] uart: [host:  0.57s (+3.62ms)|virt:     98.7ms (+0s)] ========================================
+[39;49m[32m22:33:53.7250 [INFO] uart: [host: 0.56s (+3.62ms)|virt:     98.7ms (+0s)] ========================================
+[39;49m[32m22:33:53.7280 [INFO] uart: [host:  0.57s (+3.05ms)|virt:  98.8ms (+0.1ms)] Model             : mobilenetv3_small_full_int8.tflite
+[39;49m[32m22:33:53.7280 [INFO] uart: [host: 0.57s (+3.28ms)|virt:  98.8ms (+0.1ms)] Model             : mobilenetv3_small_full_int8.tflite
+[39;49m[32m22:33:53.7320 [INFO] uart: [host:  0.57s (+3.92ms)|virt:     98.8ms (+0s)] Input             : 224 x 224 x 3 UINT8 RGB, received from the PC
+[39;49m[32m22:33:53.7320 [INFO] uart: [host: 0.57s (+3.68ms)|virt:     98.8ms (+0s)] Input             : 224 x 224 x 3 UINT8 RGB, received from the PC
+[39;49m[32m22:33:53.7388 [INFO] uart: [host:  0.58s (+6.33ms)|virt:     98.8ms (+0s)] Run mode          : FUSED DSC CFU (Ex-Dw-Pr, K=3|5, hard-swish, squeeze-and-excite)
+[39;49m[32m22:33:53.7388 [INFO] uart: [host: 0.58s (+6.34ms)|virt:     98.8ms (+0s)] Run mode          : FUSED DSC CFU (Ex-Dw-Pr, K=3|5, hard-swish, squeeze-and-excite)
+[39;49m[32m22:33:53.7425 [INFO] uart: [host:  0.58s (+4.34ms)|virt:  98.9ms (+0.1ms)] ========================================
+[39;49m[32m22:33:53.7427 [INFO] uart: [host: 0.58s (+4.35ms)|virt:  98.9ms (+0.1ms)] ========================================
+[39;49m[32m22:33:53.7447 [INFO] uart: [host:  0.59s (+2.28ms)|virt:     98.9ms (+0s)] Loading MobileNetV3 model...
+[39;49m[32m22:33:53.7448 [INFO] uart: [host: 0.58s (+2.28ms)|virt:     98.9ms (+0s)] Loading MobileNetV3 model...
+[39;49m[32m22:33:53.7472 [INFO] uart: [host:  0.59s (+2.48ms)|virt:     98.9ms (+0s)] Error_reporter OK!
+[39;49m[32m22:33:53.7474 [INFO] uart: [host: 0.59s (+2.48ms)|virt:     98.9ms (+0s)] Error_reporter OK!
+[39;49m[32m22:33:53.8240 [INFO] uart: [host: 0.66s (+75.58ms)|virt:   0.21s (+0.11s)] Input: 150528 bytes, 4 dims: 1 224 224 3
+[39;49m[32m22:33:53.8240 [INFO] uart: [host: 0.66s (+75.59ms)|virt:   0.21s (+0.11s)] Input: 150528 bytes, 4 dims: 1 224 224 3
+[39;49m[32m22:33:53.8241 [INFO] uart: [host:    0.66s (+87?s)|virt:      0.21s (+0s)] 
+[39;49m[32m22:33:53.8241 [INFO] uart: [host:    0.66s (+62?s)|virt:      0.21s (+0s)] 
+[39;49m[32m22:33:53.8243 [INFO] uart: [host:  0.66s (+0.54ms)|virt:      0.21s (+0s)] Model loaded successfully.
+[39;49m[32m22:33:53.8243 [INFO] uart: [host:  0.66s (+0.54ms)|virt:      0.21s (+0s)] Model loaded successfully.
+[39;49m[32m22:33:53.8243 [INFO] uart: [host:    0.66s (+57?s)|virt:      0.21s (+0s)] 
+[39;49m[32m22:33:53.8243 [INFO] uart: [host:    0.66s (+55?s)|virt:      0.21s (+0s)] 
+[39;49m[32m22:33:53.8273 [INFO] uart: [host:  0.67s (+3.83ms)|virt:      0.21s (+0s)] @@MAILBOX addr=0x403338b0 size=150544
+[39;49m[32m22:33:53.8273 [INFO] uart: [host:  0.67s (+3.86ms)|virt:      0.21s (+0s)] @@MAILBOX addr=0x403338b0 size=150544
+[39;49m[32m22:33:53.8277 [INFO] uart: [host:   0.67s (+0.2ms)|virt:      0.21s (+0s)] 
+[39;49m[32m22:33:53.8277 [INFO] uart: [host:  0.67s (+0.17ms)|virt:      0.21s (+0s)] 
+[39;49m[32m22:33:53.8326 [INFO] uart: [host:  0.67s (+5.05ms)|virt:   0.21s (+0.1ms)] @@READY mode=fused_dsc_cfu bytes=150528
+[39;49m[32m22:33:53.8329 [INFO] uart: [host:  0.67s (+5.06ms)|virt:   0.21s (+0.1ms)] @@READY mode=fused_dsc_cfu bytes=150528
+[39;49mpause
+Pausing emulation...
+[32m22:33:55.9154 [INFO] digilent_arty: Machine paused.
+[39;49m[33;1m(digilent_arty) [0msysbus LoadBinary @/home/x/captures/20261226_223355.dat 0x403338c0
+[33;1m(digilent_arty) [0msysbus WriteDoubleWord 0x403338bc 0xbe3b0c0b
+[33;1m(digilent_arty) [0msysbus WriteDoubleWord 0x403338b8 0x00000001
+[33;1m(digilent_arty) [0msysbus WriteDoubleWord 0x403338b4 0x00024c00
+[33;1m(digilent_arty) [0msysbus WriteDoubleWord 0x403338b0 0x494D4721
+[33;1m(digilent_arty) [0mstart
+Starting emulation...
+[32m22:33:55.9434 [INFO] digilent_arty: Machine resumed.
+[39;49m[32m22:33:55.9493 [INFO] uart: [host:   2.79s (+2.12s)|virt:   2.95s (+2.74s)] @@ACK len=150528 fnv=0xbe3b0c0b
+[39;49m[32m22:33:55.9493 [INFO] uart: [host:   2.79s (+2.12s)|virt:   2.95s (+2.74s)] @@ACK len=150528 fnv=0xbe3b0c0b
+[39;49m[32m22:33:55.9501 [INFO] uart: [host:  2.79s (+0.63ms)|virt:      2.95s (+0s)] Input tensor type: 9
+[39;49m[32m22:33:55.9501 [INFO] uart: [host:  2.79s (+0.62ms)|virt:      2.95s (+0s)] Input tensor type: 9
+[39;49m[32m22:33:55.9508 [INFO] uart: [host:   2.79s (+0.6ms)|virt:      2.95s (+0s)] Input tensor bytes: 150528
+[39;49m[32m22:33:55.9509 [INFO] uart: [host:   2.79s (+0.6ms)|virt:      2.95s (+0s)] Input tensor bytes: 150528
+[39;49m[32m22:33:55.9594 [INFO] uart: [host:    2.8s (+8.9ms)|virt:  2.96s (+13.6ms)] Converted 150528 UINT8 bytes -> INT8 at 0x4037f920
+[39;49m[32m22:33:55.9595 [INFO] uart: [host:   2.8s (+8.91ms)|virt:  2.96s (+13.6ms)] Converted 150528 UINT8 bytes -> INT8 at 0x4037f920
+[39;49m[33;1m(digilent_arty) [0m[32m22:34:15.1083 [INFO] uart: [host: 21.95s (+19.15s)|virt:   5.49s (+2.53s)] ..................................................................................................................
+[39;49m[32m22:34:15.1084 [INFO] uart: [host: 21.95s (+19.15s)|virt:   5.49s (+2.53s)] ..................................................................................................................
+[39;49m[32m22:34:15.1120 [INFO] uart: [host: 21.95s (+2.32ms)|virt:      5.49s (+0s)] "Event","Tag","Ticks"
+[39;49m[32m22:34:15.1121 [INFO] uart: [host: 21.95s (+2.14ms)|virt:      5.49s (+0s)] "Event","Tag","Ticks"
+[39;49m[32m22:34:15.1123 [INFO] uart: [host: 21.95s (+0.63ms)|virt:      5.49s (+0s)] 0,MUL,7453
+[39;49m[32m22:34:15.1123 [INFO] uart: [host: 21.95s (+0.63ms)|virt:      5.49s (+0s)] 0,MUL,7453
+[39;49m[32m22:34:15.1125 [INFO] uart: [host:  21.95s (+0.5ms)|virt:      5.49s (+0s)] 1,ADD,15834
+[39;49m[32m22:34:15.1125 [INFO] uart: [host: 21.95s (+0.49ms)|virt:      5.49s (+0s)] 1,ADD,15834
+[39;49m[32m22:34:15.2567 [INFO] uart: [host:  22.1s (+1.31ms)|virt:       5.5s (+0s)] Perf counters not enabled.
+[39;49m[32m22:34:15.2568 [INFO] uart: [host:  22.1s (+1.32ms)|virt:       5.5s (+0s)] Perf counters not enabled.
+[39;49m[32m22:34:15.2654 [INFO] uart: [host: 22.11s (+9.21ms)|virt:       5.5s (+0s)]    253M (    253297626 )  cycles total
+[39;49m[32m22:34:15.2655 [INFO] uart: [host:   22.1s (+9.2ms)|virt:       5.5s (+0s)]    253M (    253297626 )  cycles total
+[39;49m[32m22:34:15.2664 [INFO] uart: [host:  22.11s (+1.5ms)|virt:    5.5s (+0.7ms)] 
+[39;49m[32m22:34:15.2666 [INFO] uart: [host: 22.11s (+1.63ms)|virt:    5.5s (+0.7ms)] 
+[39;49m[32m22:34:15.2716 [INFO] uart: [host:  22.11s (+2.2ms)|virt:       5.5s (+0s)] ========================================
+[39;49m[32m22:34:15.2716 [INFO] uart: [host: 22.11s (+2.07ms)|virt:       5.5s (+0s)] ========================================
+[39;49m[32m22:34:15.2719 [INFO] uart: [host: 22.11s (+0.97ms)|virt:       5.5s (+0s)]  Fused DSC CFU statistics
+[39;49m[32m22:34:15.2720 [INFO] uart: [host: 22.11s (+0.97ms)|virt:       5.5s (+0s)]  Fused DSC CFU statistics
+[39;49m[32m22:34:15.2724 [INFO] uart: [host: 22.11s (+1.37ms)|virt:       5.5s (+0s)] ========================================
+[39;49m[32m22:34:15.2725 [INFO] uart: [host: 22.11s (+1.38ms)|virt:       5.5s (+0s)] ========================================
+[39;49m[32m22:34:15.2803 [INFO] uart: [host: 22.12s (+7.79ms)|virt:    5.5s (+0.1ms)] Blocks run on CFU     : 10 / 10   (8 with 5x5 depthwise, 8 with squeeze-and-excite)
+[39;49m[32m22:34:15.2804 [INFO] uart: [host: 22.12s (+7.79ms)|virt:    5.5s (+0.1ms)] Blocks run on CFU     : 10 / 10   (8 with 5x5 depthwise, 8 with squeeze-and-excite)
+[39;49m[32m22:34:15.2806 [INFO] uart: [host: 22.12s (+1.05ms)|virt:       5.5s (+0s)] CFU jobs (START)      : 23
+[39;49m[32m22:34:15.2807 [INFO] uart: [host: 22.12s (+1.05ms)|virt:       5.5s (+0s)] CFU jobs (START)      : 23
+[39;49m[32m22:34:15.2850 [INFO] uart: [host: 22.13s (+4.46ms)|virt:       5.5s (+0s)] Row strips            : 12
+[39;49m[32m22:34:15.2851 [INFO] uart: [host: 22.12s (+4.49ms)|virt:       5.5s (+0s)] Row strips            : 12
+[39;49m[32m22:34:15.2941 [INFO] uart: [host: 22.13s (+5.56ms)|virt:    5.5s (+0.1ms)] CFU busy cycles       : 10024685   (hardware counter, compute only)
+[39;49m[32m22:34:15.2943 [INFO] uart: [host: 22.13s (+5.53ms)|virt:    5.5s (+0.1ms)] CFU busy cycles       : 10024685   (hardware counter, compute only)
+[39;49m[32m22:34:15.2994 [INFO] uart: [host: 22.14s (+7.96ms)|virt:       5.5s (+0s)] Fused-path CPU cycles : 20957996   (weights + input load + compute + read-back)
+[39;49m[32m22:34:15.2995 [INFO] uart: [host: 22.14s (+7.96ms)|virt:       5.5s (+0s)] Fused-path CPU cycles : 20957996   (weights + input load + compute + read-back)
+[39;49m[32m22:34:15.2996 [INFO] uart: [host: 22.14s (+0.13ms)|virt:       5.5s (+0s)] 
+[39;49m[32m22:34:15.2996 [INFO] uart: [host: 22.14s (+0.12ms)|virt:       5.5s (+0s)] 
+[39;49m[32m22:34:15.3041 [INFO] uart: [host: 22.14s (+5.48ms)|virt:    5.5s (+0.1ms)] block  K SE  input        ->  out        hwcyc    cpucyc   strips
+[39;49m[32m22:34:15.3042 [INFO] uart: [host: 22.14s (+5.49ms)|virt:    5.5s (+0.1ms)] block  K SE  input        ->  out        hwcyc    cpucyc   strips
+[39;49m[32m22:34:15.3083 [INFO] uart: [host: 22.15s (+4.27ms)|virt:       5.5s (+0s)]   0    3 --    56x 56x16  ->  28x 28x24     114598    497253  2
+[39;49m[32m22:34:15.3084 [INFO] uart: [host: 22.15s (+4.26ms)|virt:       5.5s (+0s)]   0    3 --    56x 56x16  ->  28x 28x24     114598    497253  2
+[39;49m[32m22:34:15.3153 [INFO] uart: [host: 22.16s (+6.37ms)|virt:    5.5s (+0.1ms)]   1    3 --    28x 28x24  ->  28x 28x24     208678    478078  2
+[39;49m[32m22:34:15.3154 [INFO] uart: [host: 22.15s (+6.38ms)|virt:    5.5s (+0.1ms)]   1    3 --    28x 28x24  ->  28x 28x24     208678    478078  2
+[39;49m[32m22:34:15.3201 [INFO] uart: [host: 22.16s (+4.51ms)|virt:    5.5s (+0.1ms)]   2    5 SE    28x 28x24  ->  14x 14x32     454858    962833  1
+[39;49m[32m22:34:15.3202 [INFO] uart: [host: 22.16s (+4.52ms)|virt:    5.5s (+0.1ms)]   2    5 SE    28x 28x24  ->  14x 14x32     454858    962833  1
+[39;49m[32m22:34:15.3280 [INFO] uart: [host:  22.17s (+7.8ms)|virt:    5.5s (+0.1ms)]   3    5 SE    14x 14x32  ->  14x 14x32    1207498   2270579  1
+[39;49m[32m22:34:15.3281 [INFO] uart: [host: 22.17s (+7.79ms)|virt:    5.5s (+0.1ms)]   3    5 SE    14x 14x32  ->  14x 14x32    1207498   2270579  1
+[39;49m[32m22:34:15.3315 [INFO] uart: [host: 22.17s (+4.79ms)|virt:       5.5s (+0s)]   4    5 SE    14x 14x32  ->  14x 14x32    1207498   2269686  1
+[39;49m[32m22:34:15.3315 [INFO] uart: [host: 22.17s (+4.78ms)|virt:       5.5s (+0s)]   4    5 SE    14x 14x32  ->  14x 14x32    1207498   2269686  1
+[39;49m[32m22:34:15.3357 [INFO] uart: [host: 22.18s (+3.22ms)|virt:    5.5s (+0.1ms)]   5    5 SE    14x 14x32  ->  14x 14x40     605394   1133031  1
+[39;49m[32m22:34:15.3359 [INFO] uart: [host: 22.17s (+3.22ms)|virt:    5.5s (+0.1ms)]   5    5 SE    14x 14x32  ->  14x 14x40     605394   1133031  1
+[39;49m[32m22:34:15.3425 [INFO] uart: [host: 22.18s (+6.53ms)|virt:    5.5s (+0.1ms)]   6    5 SE    14x 14x40  ->  14x 14x40     944082   1709349  1
+[39;49m[32m22:34:15.3426 [INFO] uart: [host: 22.18s (+6.53ms)|virt:    5.5s (+0.1ms)]   6    5 SE    14x 14x40  ->  14x 14x40     944082   1709349  1
+[39;49m[32m22:34:15.3475 [INFO] uart: [host: 22.19s (+4.75ms)|virt:    5.5s (+0.1ms)]   7    5 SE    14x 14x40  ->   7x  7x72     706997   1733910  1
+[39;49m[32m22:34:15.3476 [INFO] uart: [host: 22.19s (+4.75ms)|virt:    5.5s (+0.1ms)]   7    5 SE    14x 14x40  ->   7x  7x72     706997   1733910  1
+[39;49m[32m22:34:15.3479 [INFO] uart: [host: 22.19s (+1.62ms)|virt:       5.5s (+0s)]   8    5 SE     7x  7x72  ->   7x  7x72    2287541   4951704  1
+[39;49m[32m22:34:15.3479 [INFO] uart: [host: 22.19s (+1.61ms)|virt:       5.5s (+0s)]   8    5 SE     7x  7x72  ->   7x  7x72    2287541   4951704  1
+[39;49m[32m22:34:15.3556 [INFO] uart: [host:  22.2s (+6.86ms)|virt:    5.5s (+0.1ms)]   9    5 SE     7x  7x72  ->   7x  7x72    2287541   4951573  1
+[39;49m[32m22:34:15.3557 [INFO] uart: [host: 22.19s (+6.87ms)|virt:    5.5s (+0.1ms)]   9    5 SE     7x  7x72  ->   7x  7x72    2287541   4951573  1
+[39;49m[32m22:34:15.3559 [INFO] uart: [host:  22.2s (+0.83ms)|virt:       5.5s (+0s)] ========================================
+[39;49m[32m22:34:15.3559 [INFO] uart: [host: 22.19s (+0.82ms)|virt:       5.5s (+0s)] ========================================
+[39;49m[32m22:34:15.3586 [INFO] uart: [host:  22.2s (+3.62ms)|virt:    5.5s (+0.1ms)] Top-1 class name  : green_mamba
+[39;49m[32m22:34:15.3586 [INFO] uart: [host:  22.2s (+3.63ms)|virt:    5.5s (+0.1ms)] Top-1 class name  : green_mamba
+[39;49m[32m22:34:15.3635 [INFO] uart: [host:  22.2s (+4.93ms)|virt:       5.5s (+0s)] @@FUSED blocks=10 hw_cycles=10024685 cpu_cycles=20957996
+[39;49m[32m22:34:15.3636 [INFO] uart: [host:  22.2s (+4.92ms)|virt:       5.5s (+0s)] @@FUSED blocks=10 hw_cycles=10024685 cpu_cycles=20957996
+[39;49m[32m22:34:15.3679 [INFO] uart: [host: 22.21s (+3.84ms)|virt:      5.5s (+2ms)] @@RESULT frame=1 top1=64 score_e6=671875
+[39;49m[32m22:34:15.3680 [INFO] uart: [host: 22.21s (+3.84ms)|virt:      5.5s (+2ms)] @@RESULT frame=1 top1=64 score_e6=671875
+[39;49m[32m22:34:15.3719 [INFO] uart: [host: 22.21s (+4.54ms)|virt:    5.5s (+0.1ms)] @@TOP5 64:671875 55:160156 47:27343 59:19531 53:7812
+[39;49m[32m22:34:15.3720 [INFO] uart: [host: 22.21s (+4.55ms)|virt:    5.5s (+0.1ms)] @@TOP5 64:671875 55:160156 47:27343 59:19531 53:7812
+[39;49m[32m22:34:15.5287 [INFO] uart: [host:  22.37s (+0.16s)|virt:    5.5s (+4.8ms)] @@LOGITS_E6 0,0,0,0,0,0,0,0,0,0,0
+[39;49m[32m22:34:15.5294 [INFO] uart: [host:  22.37s (+0.16s)|virt:    5.5s (+4.8ms)] @@LOGITS_E6 0,0,0,0,0,0,0,0,0,0,0
+[39;49m[32m22:34:15.5298 [INFO] uart: [host: 22.37s (+0.22ms)|virt:       5.5s (+0s)] @@END
+[39;49m[32m22:34:15.5316 [INFO] uart: [host: 22.37s (+0.17ms)|virt:       5.5s (+0s)] @@END
